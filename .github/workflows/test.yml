@@ -50,7 +50,7 @@ jobs:
       # shellcheck and jactionlint, pinned in mise.toml. bin/lint fails without
       # them rather than skipping, so this step is not optional.
       - name: Install the pinned linters
-        uses: jdx/mise-action@b44d12e7d0d8ee7461bb893e1b1993500433185b # v5.2.7
+        uses: jdx/mise-action@236a21c3b91f5db6d4e174b348674a0f0caac06d # v5.2.9
 
       - name: Install dependencies
         run: bin/setup
